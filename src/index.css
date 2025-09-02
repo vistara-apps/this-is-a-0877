@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --color-primary: hsl(220 89.8% 53.1%);
+  --color-accent: hsl(204 100% 50%);
+  --color-bg: hsl(210 40% 96.1%);
+  --color-surface: hsl(210 40% 98%);
+  --color-text: hsl(212 40% 25.1%);
+  --color-muted: hsl(210 40% 60%);
+  
+  /* Dark theme */
+  --color-dark-bg: hsl(225 25% 8%);
+  --color-dark-surface: hsl(225 20% 12%);
+  --color-dark-border: hsl(225 15% 18%);
+  --color-dark-text: hsl(210 40% 95%);
+  --color-dark-muted: hsl(210 15% 65%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--color-dark-bg);
+  color: var(--color-dark-text);
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(225 15% 30%);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(225 15% 40%);
+}
